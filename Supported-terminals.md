@@ -11,9 +11,10 @@
 - SSH with `screen`
   - `"restartScriptPath": "./start.sh"`
   - `"openInTerminal": false`
-  - Modify the start script to incorporate `screen-dm` and `; exit` to run a command via screen, and close the screen when the process exits
+  - Modify the start script to incorporate `screen -dm` to run a command via screen
   - `./start.sh`:
     ```
     #!/usr/bin/env bash
+
     screen -dm java -Xmx2G -jar fabric-server-launch.jar nogui; exit
     ```
