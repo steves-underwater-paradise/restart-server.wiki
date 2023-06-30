@@ -16,5 +16,5 @@
     ```
     #!/usr/bin/env bash
 
-    screen -dm java -Xmx2G -jar fabric-server-launch.jar nogui; exit
+    screen -dm java -Xmx2G -jar fabric-server-launch.jar nogui
     ```
