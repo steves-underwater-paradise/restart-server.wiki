@@ -1,6 +1,10 @@
 ## Compatible
 
-- Gnome Terminal
+- CMD (Windows, default)
+
+  `terminalStartCommand: "cmd /c start"`
+
+- Gnome Terminal (Linux)
 
   `terminalStartCommand: "gnome terminal --"`
 
